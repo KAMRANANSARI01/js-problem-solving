@@ -519,4 +519,4 @@
 // console.log(checkanagrams("madam" , "madam"));
 
 
-// Q-23 flex
+// Q-23 flatten array
