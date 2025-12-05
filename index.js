@@ -519,4 +519,36 @@
 // console.log(checkanagrams("madam" , "madam"));
 
 
-// Q-23 flatten array
+// Q-23 flatten array with levels
+
+// function flattenArrLevel(arr, depth) {
+//     if (depth === 0) return arr;
+
+//     let result = [];
+     
+//     arr.forEach(item => {
+//         if (Array.isArray(item)) {
+//              result.push(...flattenArrLevel(item , depth-1))
+//         }
+//         else {
+//             result.push(item);
+//         }
+//     })
+
+//     return result;
+// }
+
+// const nestedArr = [2,3,[4,5,66,[77,55,[99,56]]],10]
+// console.log(flattenArrLevel(nestedArr , 2))
+
+
+// Q-24 Convert a string to title case (hello world → Hello World)
+
+function toTitleCase(str) {
+  return str
+    .split(" ")
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
+    .join(" ");
+}
+
+console.log(toTitleCase("hello world"));
