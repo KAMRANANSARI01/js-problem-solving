@@ -544,11 +544,21 @@
 
 // Q-24 Convert a string to title case (hello world → Hello World)
 
-function toTitleCase(str) {
-  return str
-    .split(" ")
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
-    .join(" ");
-}
+// function toTitleCase(str) {
+//   return str
+//     .split(" ")
+//     .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
+//     .join(" ");
+// }
 
-console.log(toTitleCase("hello world"));
+// console.log(toTitleCase("hello world"));
+
+
+// Q-25 Replace all spaces in a string with -
+
+function removeSpace(str) {
+    return str.split(" ").join("-");
+
+};
+
+console.log(removeSpace("kamran Ansari"))
